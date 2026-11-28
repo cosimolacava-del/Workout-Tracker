@@ -3720,6 +3720,16 @@
               "reps": 10
             }
           ]
+        },
+        {
+          "name": "Ponte femorali talloni su panca",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 12,
+              "note": "corpo libero"
+            }
+          ]
         }
       ]
     }
