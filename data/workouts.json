@@ -3711,6 +3711,15 @@
               "reps": 10
             }
           ]
+        },
+        {
+          "name": "Skull crusher manubri",
+          "sets": [
+            {
+              "kg": 7.7,
+              "reps": 10
+            }
+          ]
         }
       ]
     }
