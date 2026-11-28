@@ -3687,6 +3687,16 @@
               "reps": 10
             }
           ]
+        },
+        {
+          "name": "Stacco rumeno una gamba manubri",
+          "sets": [
+            {
+              "kg": 10.7,
+              "reps": 10,
+              "perLeg": true
+            }
+          ]
         }
       ]
     }
