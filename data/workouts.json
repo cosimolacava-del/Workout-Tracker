@@ -3625,9 +3625,9 @@
       "date": "2026-11-28",
       "label": "Home C — scarico",
       "location": "Casa",
-      "status": "in_progress",
+      "status": "completed",
       "deload": true,
-      "note": "Scarico: una serie in meno, 3–4 ripetizioni dal cedimento, stessi carichi del 20/11. Prima volta con stacco rumeno a una gamba e leg curl prono (carichi leggeri, tecnica).",
+      "note": "Scarico: una serie in meno, 3–4 ripetizioni dal cedimento, stessi carichi del 20/11; ordine rivisto per ridurre i cambi dischi. Prima volta con stacco rumeno a una gamba (10,7 kg). Leg curl prono con manubrio non eseguibile: sostituito dal ponte femorali talloni su panca.",
       "exercises": [
         {
           "name": "Panca piana manubri",
@@ -3724,6 +3724,11 @@
         {
           "name": "Ponte femorali talloni su panca",
           "sets": [
+            {
+              "kg": 0,
+              "reps": 12,
+              "note": "corpo libero"
+            },
             {
               "kg": 0,
               "reps": 12,
