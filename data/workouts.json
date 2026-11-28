@@ -3695,6 +3695,11 @@
               "kg": 10.7,
               "reps": 10,
               "perLeg": true
+            },
+            {
+              "kg": 10.7,
+              "reps": 10,
+              "perLeg": true
             }
           ]
         }
