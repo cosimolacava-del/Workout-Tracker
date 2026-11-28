@@ -3619,6 +3619,16 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-11-28-home-c",
+      "date": "2026-11-28",
+      "label": "Home C — scarico",
+      "location": "Casa",
+      "status": "in_progress",
+      "deload": true,
+      "note": "Scarico: una serie in meno, 3–4 ripetizioni dal cedimento, stessi carichi del 20/11. Prima volta con stacco rumeno a una gamba e leg curl prono (carichi leggeri, tecnica).",
+      "exercises": []
     }
   ],
   "program": {
