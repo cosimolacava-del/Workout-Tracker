@@ -96,6 +96,14 @@
       "body_fat_percent": 21.9,
       "measurement_timing": "pre_workout",
       "note": "Massa grassa stimata 21,9% · sera, prima allenamento (Home C scarico)"
+    },
+    {
+      "date": "2026-12-02",
+      "kg": 67.85,
+      "body_fat_percent": 21.0,
+      "measurement_timing": "midday",
+      "time_of_day": "midday",
+      "note": "Massa grassa stimata 21,0% · misura alle 12:20 (non serale): non direttamente confrontabile con le misure pre-allenamento serali."
     }
   ]
 }
