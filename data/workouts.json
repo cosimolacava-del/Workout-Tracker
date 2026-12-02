@@ -3762,6 +3762,15 @@
               "reps": 8
             }
           ]
+        },
+        {
+          "name": "Rematore due manubri",
+          "sets": [
+            {
+              "kg": 18.7,
+              "reps": 12
+            }
+          ]
         }
       ]
     }
