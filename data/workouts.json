@@ -3743,8 +3743,8 @@
       "date": "2026-12-02",
       "label": "Home A — progressione",
       "location": "Casa",
-      "status": "in_progress",
-      "note": "Prima seduta dopo lo scarico; allenamento a mezzogiorno.",
+      "status": "completed",
+      "note": "Prima seduta dopo lo scarico, a mezzogiorno dopo sola colazione (~385 kcal): energia bassa, soprattutto sulle gambe. Alzate laterali a 7,7 kg (scelta di Cosimo, per non cambiare dischi).",
       "exercises": [
         {
           "name": "Panca piana manubri",
@@ -3842,6 +3842,10 @@
         {
           "name": "Alzate laterali manubri",
           "sets": [
+            {
+              "kg": 7.7,
+              "reps": 12
+            },
             {
               "kg": 7.7,
               "reps": 12
