@@ -3779,6 +3779,16 @@
               "reps": 9
             }
           ]
+        },
+        {
+          "name": "Bulgarian split squat",
+          "sets": [
+            {
+              "kg": 14.7,
+              "reps": 9,
+              "perLeg": true
+            }
+          ]
         }
       ]
     }
