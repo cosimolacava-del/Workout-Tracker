@@ -3737,6 +3737,15 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-02-home-a",
+      "date": "2026-12-02",
+      "label": "Home A — progressione",
+      "location": "Casa",
+      "status": "in_progress",
+      "note": "Prima seduta dopo lo scarico; allenamento a mezzogiorno.",
+      "exercises": []
     }
   ],
   "program": {

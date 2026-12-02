@@ -101,9 +101,9 @@
       "date": "2026-12-02",
       "kg": 67.85,
       "body_fat_percent": 21.0,
-      "measurement_timing": "midday",
+      "measurement_timing": "pre_workout",
       "time_of_day": "midday",
-      "note": "Massa grassa stimata 21,0% · misura alle 12:20 (non serale): non direttamente confrontabile con le misure pre-allenamento serali."
+      "note": "Massa grassa stimata 21,0% · ore 12:20, prima allenamento (Home A, a mezzogiorno): non direttamente confrontabile con le misure serali."
     }
   ]
 }
