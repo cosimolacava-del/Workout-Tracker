@@ -3745,7 +3745,17 @@
       "location": "Casa",
       "status": "in_progress",
       "note": "Prima seduta dopo lo scarico; allenamento a mezzogiorno.",
-      "exercises": []
+      "exercises": [
+        {
+          "name": "Panca piana manubri",
+          "sets": [
+            {
+              "kg": 26.7,
+              "reps": 11
+            }
+          ]
+        }
+      ]
     }
   ],
   "program": {
