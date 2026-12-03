@@ -3857,6 +3857,14 @@
           ]
         }
       ]
+    },
+    {
+      "id": "2026-12-03-home-b",
+      "date": "2026-12-03",
+      "label": "Home B — progressione",
+      "location": "Casa",
+      "status": "in_progress",
+      "exercises": []
     }
   ],
   "program": {

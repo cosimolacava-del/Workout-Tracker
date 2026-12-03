@@ -104,6 +104,13 @@
       "measurement_timing": "pre_workout",
       "time_of_day": "midday",
       "note": "Massa grassa stimata 21,0% · ore 12:20, prima allenamento (Home A, a mezzogiorno): non direttamente confrontabile con le misure serali."
+    },
+    {
+      "date": "2026-12-03",
+      "kg": 68.9,
+      "body_fat_percent": 21.7,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,7% · sera, prima allenamento (Home B), dopo cena"
     }
   ]
 }
