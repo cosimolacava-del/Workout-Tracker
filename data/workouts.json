@@ -3864,7 +3864,17 @@
       "label": "Home B — progressione",
       "location": "Casa",
       "status": "in_progress",
-      "exercises": []
+      "exercises": [
+        {
+          "name": "Romanian deadlift bilanciere",
+          "sets": [
+            {
+              "kg": 51,
+              "reps": 12
+            }
+          ]
+        }
+      ]
     }
   ],
   "program": {
