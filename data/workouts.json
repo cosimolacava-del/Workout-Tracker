@@ -3881,6 +3881,15 @@
               "reps": 12
             }
           ]
+        },
+        {
+          "name": "Panca inclinata manubri",
+          "sets": [
+            {
+              "kg": 24.7,
+              "reps": 10
+            }
+          ]
         }
       ]
     }
