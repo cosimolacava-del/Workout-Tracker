@@ -3863,7 +3863,7 @@
       "date": "2026-12-03",
       "label": "Home B — progressione",
       "location": "Casa",
-      "status": "in_progress",
+      "status": "completed",
       "exercises": [
         {
           "name": "Romanian deadlift bilanciere",
@@ -3969,10 +3969,15 @@
             {
               "kg": 7.7,
               "reps": 11
+            },
+            {
+              "kg": 7.7,
+              "reps": 9
             }
           ]
         }
-      ]
+      ],
+      "note": "Cena consumata prima della seduta. Ordine rivisto per ridurre i cambi dischi. RDL salito a 51 kg, panca inclinata a 24,7."
     }
   ],
   "program": {
