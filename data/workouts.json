@@ -3,7 +3,7 @@
     "title": "Workout Registry",
     "goal": "Aumento massa magra",
     "program": "Home 3x/week",
-    "updated": "2026-11-09",
+    "updated": "2026-12-05",
     "dumbbell_load_convention": "kg per manubrio"
   },
   "sessions": [
@@ -3978,6 +3978,152 @@
         }
       ],
       "note": "Cena consumata prima della seduta. Ordine rivisto per ridurre i cambi dischi. RDL salito a 51 kg, panca inclinata a 24,7."
+    },
+    {
+      "id": "2026-12-05-home-c",
+      "date": "2026-12-05",
+      "label": "Home C — progressione",
+      "location": "Casa",
+      "status": "completed",
+      "exercises": [
+        {
+          "name": "Panca piana manubri",
+          "sets": [
+            {
+              "kg": 24.7,
+              "reps": 15
+            },
+            {
+              "kg": 24.7,
+              "reps": 12
+            },
+            {
+              "kg": 24.7,
+              "reps": 11
+            }
+          ]
+        },
+        {
+          "name": "Rematore due manubri",
+          "sets": [
+            {
+              "kg": 18.7,
+              "reps": 14
+            },
+            {
+              "kg": 18.7,
+              "reps": 11
+            },
+            {
+              "kg": 18.7,
+              "reps": 11
+            }
+          ]
+        },
+        {
+          "name": "Pullover manubrio",
+          "sets": [
+            {
+              "kg": 16.7,
+              "reps": 15
+            },
+            {
+              "kg": 16.7,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "name": "Affondi inversi manubri",
+          "sets": [
+            {
+              "kg": 12.7,
+              "reps": 12,
+              "perLeg": true
+            },
+            {
+              "kg": 12.7,
+              "reps": 11,
+              "perLeg": true
+            },
+            {
+              "kg": 12.7,
+              "reps": 11,
+              "perLeg": true
+            }
+          ]
+        },
+        {
+          "name": "Military press in piedi",
+          "sets": [
+            {
+              "kg": 12.7,
+              "reps": 14
+            },
+            {
+              "kg": 12.7,
+              "reps": 15
+            }
+          ]
+        },
+        {
+          "name": "Stacco rumeno una gamba manubri",
+          "sets": [
+            {
+              "kg": 12.7,
+              "reps": 11,
+              "perLeg": true
+            },
+            {
+              "kg": 12.7,
+              "reps": 10,
+              "perLeg": true
+            }
+          ]
+        },
+        {
+          "name": "Curl con manubri",
+          "sets": [
+            {
+              "kg": 10.7,
+              "reps": 13
+            },
+            {
+              "kg": 10.7,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "name": "Skull crusher manubri",
+          "sets": [
+            {
+              "kg": 7.7,
+              "reps": 15
+            },
+            {
+              "kg": 7.7,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "name": "Ponte femorali talloni su panca",
+          "sets": [
+            {
+              "kg": 0,
+              "reps": 20,
+              "note": "corpo libero"
+            },
+            {
+              "kg": 0,
+              "reps": 20,
+              "note": "corpo libero"
+            }
+          ]
+        }
+      ],
+      "note": "Prima Home C piena dopo lo scarico, programma tutto a manubri. Recupero 90 s. Pullover 15/15 e ponte femorali 20/20: dalla prossima Home C pullover 18,7 kg e ponte a una gamba."
     }
   ],
   "program": {
