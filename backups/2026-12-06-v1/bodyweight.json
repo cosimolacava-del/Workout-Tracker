@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "title": "Bodyweight Log",
+    "updated": "2026-11-05",
+    "unit": "kg",
+    "measurement_protocol": "Misurazione sempre la sera prima dell'allenamento"
+  },
+  "goal": {
+    "type": "lean_gain",
+    "weekly_change_min_kg": 0.1,
+    "weekly_change_max_kg": 0.2,
+    "note": "Trend orientativo: crescita lenta e regolare; il target calorico va corretto se il peso resta fermo o sale troppo rapidamente per più settimane."
+  },
+  "entries": [
+    {
+      "date": "2026-10-31",
+      "kg": 68.3,
+      "body_fat_percent": 21,
+      "measurement_timing": "post_workout",
+      "note": "Massa grassa stimata 21,0% · dopo allenamento"
+    },
+    {
+      "date": "2026-11-03",
+      "kg": 68.05,
+      "body_fat_percent": 21.1,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,1% · prima allenamento"
+    },
+    {
+      "date": "2026-11-05",
+      "kg": 68.55,
+      "body_fat_percent": 21.55,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,55% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-08",
+      "kg": 69.35,
+      "body_fat_percent": 21.9,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,9% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-10",
+      "kg": 68.65,
+      "body_fat_percent": 21.5,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,5% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-12",
+      "kg": 68.7,
+      "body_fat_percent": 21.7,
+      "measurement_timing": "pre_workout",
+      "time_of_day": "morning",
+      "note": "Massa grassa stimata 21,7% · MATTINA a digiuno, prima allenamento: non confrontabile direttamente con le pesate serali"
+    },
+    {
+      "date": "2026-11-15",
+      "kg": 69.25,
+      "body_fat_percent": 21.9,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,9% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-17",
+      "kg": 68.8,
+      "body_fat_percent": 21.6,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,6% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-20",
+      "kg": 68.7,
+      "body_fat_percent": 21.6,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,6% · sera, prima allenamento"
+    },
+    {
+      "date": "2026-11-22",
+      "kg": 68.75,
+      "body_fat_percent": 21.6,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,6% · sera, prima allenamento (Home A scarico)"
+    },
+    {
+      "date": "2026-11-24",
+      "kg": 68.15,
+      "body_fat_percent": 21.2,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,2% · sera, prima allenamento (Home B scarico)"
+    },
+    {
+      "date": "2026-11-28",
+      "kg": 69.2,
+      "body_fat_percent": 21.9,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,9% · sera, prima allenamento (Home C scarico)"
+    },
+    {
+      "date": "2026-12-02",
+      "kg": 67.85,
+      "body_fat_percent": 21.0,
+      "measurement_timing": "pre_workout",
+      "time_of_day": "midday",
+      "note": "Massa grassa stimata 21,0% · ore 12:20, prima allenamento (Home A, a mezzogiorno): non direttamente confrontabile con le misure serali."
+    },
+    {
+      "date": "2026-12-03",
+      "kg": 68.9,
+      "body_fat_percent": 21.7,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 21,7% · sera, prima allenamento (Home B), dopo cena"
+    },
+    {
+      "date": "2026-12-05",
+      "kg": 69.35,
+      "body_fat_percent": 22.0,
+      "measurement_timing": "pre_workout",
+      "note": "Massa grassa stimata 22,0% · sera, prima allenamento (Home C), dopo cena con 1 L di birra analcolica"
+    }
+  ]
+}
