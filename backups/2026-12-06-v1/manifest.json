@@ -1,0 +1,31 @@
+{
+  "backup_date": "2026-12-06",
+  "version": "v1",
+  "source_branch": "main",
+  "files": [
+    {
+      "source": "data/bodyweight.json",
+      "backup": "backups/2026-12-06-v1/bodyweight.json",
+      "source_blob_sha": "a7b3309705ccb1fc8ef84d267467982d913b40d9",
+      "bytes": 3837
+    },
+    {
+      "source": "data/cardio.json",
+      "backup": "backups/2026-12-06-v1/cardio.json",
+      "source_blob_sha": "b84ffe0033ed44f23df0f830a229d7852af1e0f9",
+      "bytes": 951
+    },
+    {
+      "source": "data/nutrition.json",
+      "backup": "backups/2026-12-06-v1/nutrition.json",
+      "source_blob_sha": "66e5d0cae45fdc392511d3d574ac8407994cc221",
+      "bytes": 51788
+    },
+    {
+      "source": "data/workouts.json",
+      "backup": "backups/2026-12-06-v1/workouts.json",
+      "source_blob_sha": "89d7011959e0f95e732bc4327dbb6242d8b25c8c",
+      "bytes": 85121
+    }
+  ]
+}
