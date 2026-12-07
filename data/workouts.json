@@ -4124,6 +4124,102 @@
         }
       ],
       "note": "Prima Home C piena dopo lo scarico, programma tutto a manubri. Recupero 90 s. Pullover 15/15 e ponte femorali 20/20: dalla prossima Home C pullover 18,7 kg e ponte a una gamba."
+    },
+    {
+      "id": "2026-12-07-alto-a",
+      "date": "2026-12-07",
+      "label": "Parte alta A",
+      "location": "Casa",
+      "status": "completed",
+      "exercises": [
+        {
+          "name": "Panca piana manubri",
+          "sets": [
+            {
+              "kg": 26.7,
+              "reps": 12
+            },
+            {
+              "kg": 26.7,
+              "reps": 11
+            },
+            {
+              "kg": 26.7,
+              "reps": 9
+            }
+          ]
+        },
+        {
+          "name": "Rematore due manubri",
+          "sets": [
+            {
+              "kg": 18.7,
+              "reps": 12
+            },
+            {
+              "kg": 18.7,
+              "reps": 12
+            },
+            {
+              "kg": 18.7,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Pullover manubrio",
+          "sets": [
+            {
+              "kg": 17.7,
+              "reps": 12
+            },
+            {
+              "kg": 17.7,
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "name": "Military press in piedi",
+          "sets": [
+            {
+              "kg": 14.7,
+              "reps": 12
+            },
+            {
+              "kg": 14.7,
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "name": "Curl inclinato manubri",
+          "sets": [
+            {
+              "kg": 7.7,
+              "reps": 13
+            },
+            {
+              "kg": 7.7,
+              "reps": 13
+            }
+          ]
+        },
+        {
+          "name": "Skull crusher manubri",
+          "sets": [
+            {
+              "kg": 7.7,
+              "reps": 15
+            },
+            {
+              "kg": 7.7,
+              "reps": 12
+            }
+          ]
+        }
+      ],
+      "note": "Prima seduta del programma 4 giorni alto/basso. Nuova regola: incrementi minimi (+1 kg per manubrio, +2 kg bilanciere) quando tutte le serie arrivano al massimo del range. Pullover salito a 17,7 (+1 kg)."
     }
   ],
   "program": {
