@@ -2,8 +2,8 @@
   "meta": {
     "title": "Workout Registry",
     "goal": "Aumento massa magra",
-    "program": "Home 3x/week",
-    "updated": "2026-12-05",
+    "program": "Home 4x/week (alto/basso)",
+    "updated": "2026-12-07",
     "dumbbell_load_convention": "kg per manubrio"
   },
   "sessions": [
@@ -4127,7 +4127,7 @@
     }
   ],
   "program": {
-    "A": [
+    "Alto A": [
       [
         "Panca piana manubri",
         "3×8–12"
@@ -4137,8 +4137,8 @@
         "3×8–12"
       ],
       [
-        "Bulgarian split squat",
-        "3×8–12/gamba"
+        "Pullover manubrio",
+        "2×10–15"
       ],
       [
         "Military press in piedi",
@@ -4151,32 +4151,16 @@
       [
         "Skull crusher manubri",
         "2×10–15"
-      ],
-      [
-        "Alzate laterali manubri",
-        "3×12–20"
       ]
     ],
-    "B": [
+    "Basso A": [
       [
         "Romanian deadlift bilanciere",
         "3×8–12"
       ],
       [
-        "Panca inclinata manubri",
-        "3×8–12"
-      ],
-      [
-        "Rematore petto appoggiato panca inclinata",
-        "3×8–12"
-      ],
-      [
-        "Pullover manubrio",
-        "2×10–15"
-      ],
-      [
-        "Squat sumo manubrio",
-        "3×10–15"
+        "Bulgarian split squat",
+        "3×8–12/gamba"
       ],
       [
         "Curl di concentrazione",
@@ -4185,32 +4169,28 @@
       [
         "Alzate laterali manubri",
         "3×12–20"
+      ],
+      [
+        "Ponte femorali una gamba",
+        "2×8–15/gamba"
       ]
     ],
-    "C": [
+    "Alto B": [
       [
-        "Stacco rumeno una gamba manubri",
-        "2×10–15/gamba"
+        "Panca inclinata manubri",
+        "3×8–12"
       ],
       [
         "Panca piana manubri",
-        "3×10–15"
-      ],
-      [
-        "Rematore due manubri",
-        "3×10–15"
-      ],
-      [
-        "Pullover manubrio",
         "2×10–15"
       ],
       [
-        "Affondi inversi manubri",
-        "3×10–15/gamba"
+        "Rematore due manubri",
+        "2×10–15"
       ],
       [
-        "Ponte femorali talloni su panca",
-        "2×12–20"
+        "Rematore petto appoggiato panca inclinata",
+        "3×8–12"
       ],
       [
         "Military press in piedi",
@@ -4223,6 +4203,28 @@
       [
         "Skull crusher manubri",
         "2×10–15"
+      ]
+    ],
+    "Basso B": [
+      [
+        "Squat sumo manubrio",
+        "3×10–15"
+      ],
+      [
+        "Pullover manubrio",
+        "2×10–15"
+      ],
+      [
+        "Affondi inversi manubri",
+        "3×10–15/gamba"
+      ],
+      [
+        "Stacco rumeno una gamba manubri",
+        "2×10–15/gamba"
+      ],
+      [
+        "Alzate laterali manubri",
+        "3×12–20"
       ]
     ]
   }
