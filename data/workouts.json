@@ -4,7 +4,8 @@
     "goal": "Aumento massa magra",
     "program": "Home 4x/week (alto/basso)",
     "updated": "2026-12-07",
-    "dumbbell_load_convention": "kg per manubrio"
+    "dumbbell_load_convention": "kg per manubrio",
+    "progression": "Doppia progressione: si sale solo quando tutte le serie arrivano al massimo del range; incremento minimo +1 kg per manubrio (+2 kg bilanciere). Multiarticolari 1–3 ripetizioni di riserva, isolamento 0–1. Recupero 2–3′ multiarticolari, 60–120″ isolamento. Scarico ogni 5–7 settimane dimezzando le serie."
   },
   "sessions": [
     {
@@ -4226,11 +4227,11 @@
     "Alto A": [
       [
         "Panca piana manubri",
-        "3×8–12"
+        "3×8–12 · rec. 2–3′"
       ],
       [
         "Rematore due manubri",
-        "3×8–12"
+        "3×8–12 · rec. 2–3′"
       ],
       [
         "Pullover manubrio",
@@ -4238,43 +4239,51 @@
       ],
       [
         "Military press in piedi",
-        "2×8–12"
+        "2×8–12 · rec. 2–3′"
       ],
       [
         "Curl inclinato manubri",
         "2×10–15"
       ],
       [
-        "Skull crusher manubri",
+        "Estensioni tricipiti sopra la testa",
         "2×10–15"
       ]
     ],
     "Basso A": [
       [
         "Romanian deadlift bilanciere",
-        "3×8–12"
+        "3×8–12 · rec. 2–3′"
       ],
       [
         "Bulgarian split squat",
-        "3×8–12/gamba"
+        "3×8–12/gamba · rec. 2–3′"
       ],
       [
-        "Curl di concentrazione",
-        "2×10–15"
+        "Leg curl scivolato",
+        "2×8–15"
+      ],
+      [
+        "Calf raise in piedi su gradino",
+        "3×10–20"
       ],
       [
         "Alzate laterali manubri",
         "3×12–20"
       ],
       [
-        "Ponte femorali una gamba",
-        "2×8–15/gamba"
+        "Alzate posteriori a 90° manubri",
+        "2×12–20"
+      ],
+      [
+        "Crunch inverso",
+        "2×10–20"
       ]
     ],
     "Alto B": [
       [
         "Panca inclinata manubri",
-        "3×8–12"
+        "3×8–12 · rec. 2–3′"
       ],
       [
         "Panca piana manubri",
@@ -4304,11 +4313,7 @@
     "Basso B": [
       [
         "Squat sumo manubrio",
-        "3×10–15"
-      ],
-      [
-        "Pullover manubrio",
-        "2×10–15"
+        "3×10–15 · rec. 2–3′"
       ],
       [
         "Affondi inversi manubri",
@@ -4319,8 +4324,20 @@
         "2×10–15/gamba"
       ],
       [
+        "Calf raise in piedi su gradino",
+        "3×10–20"
+      ],
+      [
         "Alzate laterali manubri",
         "3×12–20"
+      ],
+      [
+        "Alzate posteriori a 90° manubri",
+        "2×12–20"
+      ],
+      [
+        "Crunch con manubrio",
+        "2×10–20"
       ]
     ]
   }
