@@ -51,10 +51,8 @@
 
 <section class="panel" id="tab-weight">
   <section class="grid"><div class="card"><small>PESO CORPOREO</small><h2 id="weightHeadline">Nessuna misura</h2><p class="muted">Pesata prima di ogni allenamento, sempre nelle stesse condizioni. Scrivimi peso e % grasso in chat e li registro qui.</p></div><div class="card"><small>TREND OBIETTIVO</small><h2>−0,25/−0,4 kg/settimana</h2><p class="muted">Ricomposizione dal 08/12/2026: meno grasso, forza e muscolo in crescita (deficit moderato). Si valuta sulla media settimanale; se cala meno di 0,2 kg per 2 settimane −100/150 kcal, se più di 0,5 kg +100/150 kcal.</p></div></section>
-  <section class="card"><small>ANDAMENTO</small><h2>Peso nel tempo</h2><canvas id="weightChartFull" height="280"></canvas></section>
-  <section class="card"><small>MEDIA SETTIMANALE</small><h2>Peso medio per settimana</h2><p class="muted">Un punto per settimana (lunedì–domenica, etichetta = lunedì). È il dato da guardare per i progressi: le singole pesate oscillano con cibo e liquidi.</p><canvas id="weightChartWeekly" height="280"></canvas></section>
-  <section class="card"><small>MASSA GRASSA</small><h2>Massa grassa nel tempo (%)</h2><p class="muted">Stima della bilancia impedenziometrica: oscilla molto con cibo e liquidi, conta la tendenza.</p><canvas id="bfChartFull" height="280"></canvas></section>
-  <section class="card"><small>MASSA GRASSA · MEDIA SETTIMANALE</small><h2>Massa grassa media per settimana (%)</h2><canvas id="bfChartWeekly" height="280"></canvas></section>
+  <section class="card"><small>ANDAMENTO</small><h2>Peso nel tempo</h2><div class="view-toggles"><button class="view-btn on" data-view="wWeekly">Media settimanale</button><button class="view-btn" data-view="wTrend">Linea di trend</button></div><canvas id="weightChartFull" height="300"></canvas><p class="muted">Media settimanale: un punto per settimana (lunedì–domenica, a metà settimana). Il trend è la retta di regressione sulle medie settimanali (o sulle misure, se la media è spenta).</p></section>
+  <section class="card"><small>MASSA GRASSA</small><h2>Massa grassa nel tempo (%)</h2><div class="view-toggles"><button class="view-btn on" data-view="bWeekly">Media settimanale</button><button class="view-btn" data-view="bTrend">Linea di trend</button><button class="view-btn on" data-view="bErr">Barre di errore</button></div><canvas id="bfChartFull" height="300"></canvas><p class="muted">Bilancia Weight Watchers (bioimpedenza piede-piede). Il manuale non indica una tolleranza numerica e avverte che la massa grassa oscilla molto più del peso. Le barre (±5 punti) indicano l'ordine di grandezza dell'errore di queste bilance rispetto alla DXA negli studi di validazione: il valore assoluto è incerto, conta la tendenza.</p></section>
   <section class="card"><small>REGISTRO</small><h2>Misurazioni</h2><div id="weightHistory"></div></section>
 </section>
 </main>
@@ -62,4 +60,4 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="app.js?v=20261209-peso-bf"></script></body></html>
+<script src="app.js?v=20261209-peso-v3"></script></body></html>
