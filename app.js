@@ -117,9 +117,27 @@ function drawCardioDistance(){const pts=(CARDIO?.activities||[]).slice().sort((a
 function paceSeconds(p){if(!p)return null;const m=String(p).match(/(\d+):(\d+)/);return m?Number(m[1])*60+Number(m[2]):null}
 function drawCardioPace(){const pts=(CARDIO?.activities||[]).slice().sort((a,b)=>(a.start_datetime||a.date||'').localeCompare(b.start_datetime||b.date||'')).map(a=>({label:fmtDate(a.date).slice(0,5),value:paceSeconds(a.pace)})).filter(x=>x.value!=null);lineChart('cardioPaceChart',pts,{empty:'Nessun passo medio disponibile.'})}
 function switchTab(name){$$('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===name));$$('.panel').forEach(p=>p.classList.toggle('active',p.id===`tab-${name}`));setTimeout(()=>{if(name==='dashboard'){drawCalories('kcalChart');drawWeight('weightChart');drawForceCharts()}if(name==='nutrition')drawCalories('kcalChartNutrition');if(name==='training'){if($('#exerciseSelect').value)drawExercise($('#exerciseSelect').value);drawForceCharts()}if(name==='cardio'){drawCardioDistance();drawCardioPace()}if(name==='weight')drawWeight('weightChartFull')},20)}
-Promise.all([
- fetch('data/workouts.json?v='+Date.now()).then(r=>r.json()),
- fetch('data/nutrition.json?v='+Date.now()).then(r=>r.json()),
- fetch('data/bodyweight.json?v='+Date.now()).then(r=>r.json()),
- fetch('data/cardio.json?v='+Date.now()).then(r=>r.json())
-]).then(([w,n,b,c])=>{DB=w;NUTRITION=n;WEIGHT=b;CARDIO=c;render();$$('.tab').forEach(x=>x.addEventListener('click',()=>switchTab(x.dataset.tab)));$('#search').addEventListener('input',e=>renderSessions(e.target.value));$('#exerciseSelect').addEventListener('change',e=>drawExercise(e.target.value));$('#exportBtn').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({workouts:DB,nutrition:NUTRITION,bodyweight:WEIGHT,cardio:CARDIO},null,2)],{type:'application/json'}));a.download='fitness-export.json';a.click()});window.addEventListener('resize',()=>{const active=$('.tab.active')?.dataset.tab;switchTab(active||'dashboard')})});
+// --- Firebase (Firestore): fonte dati principale; i file JSON in data/ restano come archivio e riserva ---
+const FB_CONFIG={apiKey:"AIzaSyAKE_hByZSrIBQB-61ZAxg5IxmVhA9KUc0",authDomain:"workout-tracker-8948c.firebaseapp.com",projectId:"workout-tracker-8948c",storageBucket:"workout-tracker-8948c.firebasestorage.app",messagingSenderId:"102797824837",appId:"1:102797824837:web:8777b70c39f89fdce8242c"};
+let FS=null;
+try{if(window.firebase){firebase.initializeApp(FB_CONFIG);FS=firebase.firestore();}}catch(e){console.warn('Firebase non disponibile',e)}
+const DATA_DOCS=['workouts','nutrition','bodyweight','cardio'];
+async function loadData(name){
+ if(FS){try{const s=await FS.collection('tracker').doc(name).get();if(s.exists&&s.data().json)return JSON.parse(s.data().json)}catch(e){console.warn('Firestore '+name,e)}}
+ return fetch('data/'+name+'.json?v='+Date.now()).then(r=>r.json());
+}
+window.WT={
+ user:()=>window.firebase&&firebase.auth().currentUser?firebase.auth().currentUser.email:null,
+ login:()=>firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider()),
+ async load(name){const s=await FS.collection('tracker').doc(name).get({source:'server'});return s.exists?JSON.parse(s.data().json):null},
+ async save(name,obj){
+  if(!DATA_DOCS.includes(name))throw new Error('documento sconosciuto: '+name);
+  if(!WT.user())throw new Error('non autenticato');
+  const json=JSON.stringify(obj);const ref=FS.collection('tracker').doc(name);
+  await ref.set({json,updated:firebase.firestore.FieldValue.serverTimestamp(),by:WT.user()});
+  const back=await ref.get({source:'server'});return back.exists&&back.data().json===json;
+ }
+};
+if(window.firebase){firebase.auth().onAuthStateChanged(u=>{const b=document.getElementById('loginBtn');if(b){b.textContent=u?('✓ '+u.email.split('@')[0]):'Accedi';b.title=u?u.email:'Accedi con Google per salvare i dati'}})}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='loginBtn'&&!WT.user())WT.login().catch(err=>alert('Accesso non riuscito: '+err.message))});
+Promise.all(DATA_DOCS.map(loadData)).then(([w,n,b,c])=>{DB=w;NUTRITION=n;WEIGHT=b;CARDIO=c;render();$$('.tab').forEach(x=>x.addEventListener('click',()=>switchTab(x.dataset.tab)));$('#search').addEventListener('input',e=>renderSessions(e.target.value));$('#exerciseSelect').addEventListener('change',e=>drawExercise(e.target.value));$('#exportBtn').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({workouts:DB,nutrition:NUTRITION,bodyweight:WEIGHT,cardio:CARDIO},null,2)],{type:'application/json'}));a.download='fitness-export.json';a.click()});window.addEventListener('resize',()=>{const active=$('.tab.active')?.dataset.tab;switchTab(active||'dashboard')})});
