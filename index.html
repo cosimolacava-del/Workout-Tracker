@@ -5,7 +5,7 @@
 <title>Fitness Registry</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="topbar"><div><small>FITNESS REGISTRY</small><h1>Workout & Nutrition</h1><p>Allenamento, alimentazione, corsa, calorie e peso in un unico posto</p></div><button id="exportBtn">Esporta dati</button></header>
+<header class="topbar"><div><small>FITNESS REGISTRY</small><h1>Workout & Nutrition</h1><p>Allenamento, alimentazione, corsa, calorie e peso in un unico posto</p></div><div class="topbar-actions"><button id="loginBtn">Accedi</button><button id="exportBtn">Esporta dati</button></div></header>
 <nav class="tabs" aria-label="Sezioni">
   <button class="tab active" data-tab="dashboard">Dashboard</button>
   <button class="tab" data-tab="nutrition">Alimentazione</button>
@@ -56,4 +56,7 @@
 </section>
 </main>
 <footer>Dati: <code>data/workouts.json</code> • <code>data/nutrition.json</code> • <code>data/cardio.json</code> • <code>data/bodyweight.json</code></footer>
-<script src="app.js?v=20261017-force2"></script></body></html>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="app.js?v=20261209-firebase"></script></body></html>
