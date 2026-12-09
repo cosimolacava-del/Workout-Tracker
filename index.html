@@ -50,13 +50,16 @@
 </section>
 
 <section class="panel" id="tab-weight">
-  <section class="grid"><div class="card"><small>PESO CORPOREO</small><h2 id="weightHeadline">Nessuna misura</h2><p class="muted">Una misurazione a settimana è sufficiente. Scrivimi il peso in chat e lo registro qui.</p></div><div class="card"><small>TREND OBIETTIVO</small><h2>+0,1–0,2 kg/settimana</h2><p class="muted">Ritmo iniziale orientativo per aumentare massa con surplus moderato. Lo correggiamo in base alla risposta reale.</p></div></section>
+  <section class="grid"><div class="card"><small>PESO CORPOREO</small><h2 id="weightHeadline">Nessuna misura</h2><p class="muted">Pesata prima di ogni allenamento, sempre nelle stesse condizioni. Scrivimi peso e % grasso in chat e li registro qui.</p></div><div class="card"><small>TREND OBIETTIVO</small><h2>−0,25/−0,4 kg/settimana</h2><p class="muted">Fase di definizione dal 08/12/2026 (deficit moderato). Si valuta sulla media settimanale; se cala meno di 0,2 kg per 2 settimane −100/150 kcal, se più di 0,5 kg +100/150 kcal.</p></div></section>
   <section class="card"><small>ANDAMENTO</small><h2>Peso nel tempo</h2><canvas id="weightChartFull" height="280"></canvas></section>
+  <section class="card"><small>MEDIA SETTIMANALE</small><h2>Peso medio per settimana</h2><p class="muted">Un punto per settimana (lunedì–domenica, etichetta = lunedì). È il dato da guardare per i progressi: le singole pesate oscillano con cibo e liquidi.</p><canvas id="weightChartWeekly" height="280"></canvas></section>
+  <section class="card"><small>MASSA GRASSA</small><h2>Massa grassa nel tempo (%)</h2><p class="muted">Stima della bilancia impedenziometrica: oscilla molto con cibo e liquidi, conta la tendenza.</p><canvas id="bfChartFull" height="280"></canvas></section>
+  <section class="card"><small>MASSA GRASSA · MEDIA SETTIMANALE</small><h2>Massa grassa media per settimana (%)</h2><canvas id="bfChartWeekly" height="280"></canvas></section>
   <section class="card"><small>REGISTRO</small><h2>Misurazioni</h2><div id="weightHistory"></div></section>
 </section>
 </main>
-<footer>Dati: <code>data/workouts.json</code> • <code>data/nutrition.json</code> • <code>data/cardio.json</code> • <code>data/bodyweight.json</code></footer>
+<footer>Dati: Firebase Firestore (progetto <code>workout-tracker-8948c</code>) • archivio al 09/12/2026 in <code>data/</code></footer>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="app.js?v=20261209-firebase"></script></body></html>
+<script src="app.js?v=20261209-peso-bf"></script></body></html>
