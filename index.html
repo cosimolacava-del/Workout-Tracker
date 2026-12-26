@@ -17,6 +17,7 @@
 <section class="panel active" id="tab-dashboard">
   <section id="stats" class="stats"></section>
   <section class="card"><div class="head"><div><small>INDICE DI FORZA</small><h2><span id="forceIndex">—</span> <span class="muted" id="forceDelta"></span></h2></div></div><canvas id="forceChart" height="230"></canvas><p class="muted">Indice sintetico normalizzato (base 100) su petto, schiena, gambe, spalle, bicipiti e tricipiti.</p></section>
+  <section class="card"><div class="head"><div><small>BILANCIO CALORICO</small><h2>Deficit / surplus</h2></div></div><canvas id="balanceChartDash" height="220"></canvas><p id="balanceChartDashSummary" class="muted"></p></section>
   <section class="card"><div class="head"><div><small>QUALITÀ ALIMENTARE</small><h2>Voto medio</h2></div></div><div id="qualityAvgD"></div></section>
   <section class="grid">
     <div class="card"><div class="head"><div><small>OGGI</small><h2>Calorie e macro</h2></div><div id="dashDate" class="muted"></div></div><div id="dashMacros" class="macro-grid"></div><div id="dashTargetNote" class="muted"></div></div>
@@ -33,6 +34,7 @@
   <section class="card"><div class="head"><div><small>TARGET</small><h2>Obiettivi quotidiani</h2></div></div><div id="nutritionTargets" class="target-grid"></div><p id="targetExplanation" class="muted"></p></section>
   <section class="card nutrition-card"><div class="head"><div><small>NUTRIZIONE</small><h2>Oggi</h2></div><div id="nutritionDate" class="muted"></div></div><div id="nutritionTotals" class="macro-grid"></div><div id="nutritionProgress"></div><div id="nutritionMeals"></div><p class="muted">Voto qualità A–E: proteine, fibre e vegetali, grado di lavorazione, qualità dei grassi, zuccheri e alcol (A ≥ 8,5 · B 7–8,4 · C 5,5–6,9 · D 4–5,4 · E &lt; 4). Il voto della giornata è la media pesata per kcal; tratteggiato = provvisorio.</p><p class="muted">Le stime da foto o descrizioni vaghe sono approssimative; diventano più precise con peso, quantità o etichetta nutrizionale.</p></section>
   <section class="card"><small>CALORIE</small><h2>Grafico giornaliero</h2><canvas id="kcalChartNutrition" height="260"></canvas></section>
+  <section class="card"><small>BILANCIO</small><h2>Deficit / surplus giornaliero</h2><canvas id="balanceChart" height="280"></canvas><p id="balanceChartSummary" class="muted"></p><p class="muted">Percentuale delle calorie del giorno rispetto al mantenimento stimato: verde = deficit, rosso = surplus. La linea gialla tratteggiata è il target della ricomposizione.</p></section>
   <section class="card"><small>DIARIO</small><h2>Storico nutrizione</h2><div id="nutritionHistory"></div></section>
 </section>
 
@@ -60,4 +62,4 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<script src="app.js?v=20261209-peso-v5"></script></body></html>
+<script src="app.js?v=20261226-bilancio"></script></body></html>
