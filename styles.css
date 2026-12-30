@@ -15,3 +15,4 @@ canvas{width:100%;background:#0b1220;border:1px solid var(--line);border-radius:
 .topbar-actions{display:flex;gap:8px;flex-wrap:wrap}
 .view-toggles{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}.view-btn{padding:6px 10px;font-size:13px;opacity:.6}.view-btn.on{opacity:1;border-color:#a7f3d0;color:#a7f3d0}
 .bal{display:inline-block;font-size:12px;font-weight:600;border:1px solid;border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:middle}
+.session.bands{border-left:4px solid #a78bfa;background:rgba(167,139,250,.07)}.tag-bands{display:inline-block;margin-left:8px;font-size:12px;font-weight:600;color:#c4b5fd;border:1px solid #a78bfa;border-radius:999px;padding:1px 8px;vertical-align:middle}
