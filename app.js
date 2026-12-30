@@ -1,7 +1,7 @@
 let DB,NUTRITION,WEIGHT,CARDIO;
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const fmtDate=iso=>iso?new Date(`${iso}T12:00:00`).toLocaleDateString('it-IT'):'—';
-const setText=(s,e)=>s.kg==null?`${s.reps} reps`:`${s.kg} kg × ${s.reps}${e.perLeg?' /gamba':''}`;
+const setText=(s,e)=>s.band?`${s.band} × ${s.reps}${e.perLeg?' /gamba':''}`:s.kg==null?`${s.reps} reps`:`${s.kg} kg × ${s.reps}${e.perLeg?' /gamba':''}`;
 function exHTML(e){return `<div class="exercise"><div><b>${e.name}</b>${e.note?`<div class="muted">${e.note}</div>`:''}</div><div class="sets">${e.sets.map(s=>`<span class="set">${setText(s,e)}</span>`).join('')}</div></div>`}
 function sumDay(day){return (day?.meals||[]).reduce((a,m)=>({energy:a.energy+(m.energy||0),protein:a.protein+(m.protein||0),carbs:a.carbs+(m.carbs||0),fat:a.fat+(m.fat||0)}),{energy:0,protein:0,carbs:0,fat:0})}
 function dayTotals(day){return day?.totals||sumDay(day)}
@@ -38,7 +38,7 @@ function renderTraining(){
  $('#program').innerHTML=Object.entries(DB.program||{}).map(([k,v])=>`<div class="day"><b>Giorno ${k}</b>${v.map(x=>`<div class="prog"><span>${x[0]}</span><strong>${x[1]}</strong></div>`).join('')}</div>`).join('');
  renderSessions(''); const names=[...new Set((DB.sessions||[]).flatMap(s=>s.exercises.map(e=>e.name)))].sort(); $('#exerciseSelect').innerHTML=names.map(n=>`<option>${n}</option>`).join(''); $('#exerciseSelect').value=names.includes('Panca piana manubri')?'Panca piana manubri':names[0]; if(names.length)drawExercise($('#exerciseSelect').value);
 }
-function renderSessions(q){q=(q||'').toLowerCase();$('#sessions').innerHTML=(DB.sessions||[]).filter(s=>!q||s.label.toLowerCase().includes(q)||s.exercises.some(e=>e.name.toLowerCase().includes(q))).map(s=>`<article class="session"><b>${s.label}</b><div class="muted">${s.date?fmtDate(s.date):'Data non recuperata'} • ${s.location}</div>${s.exercises.map(exHTML).join('')}</article>`).join('')}
+function renderSessions(q){q=(q||'').toLowerCase();$('#sessions').innerHTML=(DB.sessions||[]).filter(s=>!q||s.label.toLowerCase().includes(q)||s.exercises.some(e=>e.name.toLowerCase().includes(q))).map(s=>`<article class="session${s.bands?' bands':''}"><b>${s.label}</b>${s.bands?'<span class="tag-bands">Elastici · fuori indice</span>':''}<div class="muted">${s.date?fmtDate(s.date):'Data non recuperata'} • ${s.location}</div>${s.exercises.map(exHTML).join('')}</article>`).join('')}
 function renderWeight(){const entries=(WEIGHT.entries||[]).slice().sort((a,b)=>b.date.localeCompare(a.date)), w=entries[0]; $('#currentWeight').textContent=w?`${w.kg} kg`:'nessun dato'; $('#weightHeadline').textContent=w?`${w.kg} kg · ${fmtDate(w.date)}`:'Nessuna misura'; $('#weightHistory').innerHTML=entries.length?entries.map(e=>`<div class="session"><b>${fmtDate(e.date)}</b><div class="muted">${e.kg} kg${e.note?` • ${e.note}`:''}</div></div>`).join(''):'<p class="muted">Quando mi comunichi la prima pesata comparirà qui.</p>'}
 function cardioRow(a){return `<div class="session"><b>${fmtDate(a.date)} · ${a.type||'Cardio'}</b><div class="muted">${a.distance_km??'—'} km • ${a.pace||'—'} min/km • ${a.speed_kmh??'—'} km/h • ${a.energy_kcal??'—'} kcal</div><div class="muted">${a.source||''}${a.route_id?' • GPS/route disponibile':''}</div></div>`}
 function renderCardio(){const entries=(CARDIO?.activities||[]).slice().sort((a,b)=>(b.start_datetime||b.date||'').localeCompare(a.start_datetime||a.date||'')), c=entries[0]; $('#cardioHeadline').textContent=c?`${c.distance_km} km · ${c.pace||'—'} min/km`:'Nessuna attività'; $('#cardioLatest').innerHTML=c?cardioRow(c):'<p class="muted">Nessuna attività cardio registrata.</p>'; $('#cardioHistory').innerHTML=entries.length?entries.map(cardioRow).join(''):'<p class="muted">Nessuna attività cardio registrata.</p>'; $('#cardioSyncStatus').textContent=CARDIO?.meta?.sync_source?'MapMyRun collegato':'Sync predisposta'; drawCardioDistance(); drawCardioPace()}
@@ -130,7 +130,7 @@ const FORCE_LIFTS=[
 ];
 function forceHistory(){
  const level={},lastVal={},history=[];
- const sessions=(DB.sessions||[]).filter(s=>s.date).slice().sort((a,b)=>a.date.localeCompare(b.date));
+ const sessions=(DB.sessions||[]).filter(s=>s.date&&!s.noForce).slice().sort((a,b)=>a.date.localeCompare(b.date));
  for(const s of sessions){
   for(const lift of FORCE_LIFTS){
    let logSum=0,n=0,seen=false;
